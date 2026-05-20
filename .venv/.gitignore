@@ -1,0 +1,18 @@
+# secrets
+.env
+
+# python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# PyCharm
+.idea/
+
+# local app data
+chroma_db/
+tmp/
+
+# logs
+*.log
